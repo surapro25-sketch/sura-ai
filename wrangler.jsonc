@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sura-gpt-telegram",
+  "main": "worker.js",
+  "compatibility_date": "2025-03-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": { "binding": "AI" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sura-gpt-history",
+      "database_id": "3bc80284-54fd-4165-b11c-93687e035705"
+    }
+  ]
+}
